@@ -1,0 +1,41 @@
+id,mode,w,alpha,power,beta_alpha_ratio,n_total,df,exp_n_total,exp_actual_power,exp_power,exp_ncp,exp_critical_chi2,exp_alpha,exp_beta,exp_w,not
+1,a-priori,0.3,0.05,0.8,,,1,,,,,,,,,orta etki 2x2
+2,a-priori,0.1,0.05,0.8,,,1,,,,,,,,,kucuk etki
+3,a-priori,0.5,0.05,0.8,,,1,,,,,,,,,buyuk etki
+4,a-priori,0.3,0.05,0.95,,,5,220,0.9502155,,19.8000000,11.0704977,,,,CONTRACT.md bolum 9 acik vektoru
+5,a-priori,0.3,0.05,0.8,,,2,,,,,,,,,2x3
+6,a-priori,0.25,0.05,0.9,,,2,,,,,,,,,degerlendirme sorusu 2
+7,a-priori,0.1,0.01,0.95,,,4,,,,,,,,,degerlendirme sorusu 3
+8,a-priori,0.35,0.05,0.9,,,3,,,,,,,,,degerlendirme sorusu 6
+9,a-priori,0.2,0.05,0.8,,,4,,,,,,,,,3x3
+10,a-priori,0.2,0.1,0.85,,,6,,,,,,,,,3x4
+11,a-priori,0.15,0.01,0.9,,,9,,,,,,,,,4x4
+12,a-priori,0.3,0.001,0.99,,,1,,,,,,,,,cok kucuk alfa
+13,a-priori,0.05,0.05,0.8,,,1,,,,,,,,,buyuk N
+14,a-priori,0.01,0.05,0.8,,,1,,,,,,,,,cok buyuk N
+15,a-priori,0.9,0.05,0.8,,,1,,,,,,,,,cok kucuk N
+16,a-priori,2,0.05,0.8,,,1,,,,,,,,,N alt siniri
+17,a-priori,0.3,0.05,0.8,,,20,,,,,,,,,buyuk df
+18,a-priori,0.3,0.05,0.8,,,100,,,,,,,,,cok buyuk df
+19,a-priori,0.3,0.05,0.051,,,1,,,,,,,,,guc alfanin hemen ustunde
+20,a-priori,0.3,0.05,0.999,,,1,,,,,,,,,cok yuksek guc
+21,post-hoc,0.3,0.05,,,100,1,,,,,,,,,degerlendirme sorusu 4
+22,post-hoc,0.2,0.05,,,200,6,,,,,,,,,degerlendirme sorusu 5
+23,post-hoc,0.1,0.05,,,50,1,,,,,,,,,dusuk guc
+24,post-hoc,0.5,0.01,,,80,4,,,,,,,,,
+25,post-hoc,0.25,0.1,,,120,2,,,,,,,,,
+26,post-hoc,0.3,0.05,,,10,1,,,,,,,,,cok kucuk N
+27,post-hoc,0.02,0.05,,,10000,3,,,,,,,,,buyuk N
+28,post-hoc,0.4,0.001,,,150,9,,,,,,,,,
+29,post-hoc,0.15,0.05,,,500,30,,,,,,,,,buyuk df
+30,post-hoc,0.8,0.05,,,200,1,,,,,,,,,guc 1'e yakin
+31,post-hoc,0.3,0.05,,,100,5,,,0.6235846,9.0000000,11.0704977,,,,CONTRACT.md bolum 9 acik vektoru
+32,compromise,0.3,,,1,100,5,,,0.8252545,9.0000000,7.6804954,0.1747455,0.1747455,,CONTRACT.md bolum 9 acik vektoru
+33,criterion,0.3,,0.95,,100,5,,,,9.0000000,4.6618452,0.4585253,,,CONTRACT.md bolum 9 acik vektoru
+34,sensitivity,,0.05,0.95,,100,5,,,,19.7801344,11.0704977,,,0.4447486,CONTRACT.md bolum 9 acik vektoru
+35,compromise,0.2,,,4,150,1,,,,,,,,,
+36,compromise,0.3,,,1,100000,1,,,,,,,,,alfa ve beta asiri kucuk; motor NO_SOLUTION der
+37,criterion,0.1,,0.8,,300,2,,,,,,,,,
+38,criterion,0.5,,0.95,,2000,1,,,,,,,,,alfa asiri kucuk
+39,sensitivity,,0.01,0.8,,80,1,,,,,,,,,
+40,sensitivity,,0.05,0.051,,100,1,,,,,,,,,guc alfanin hemen ustunde

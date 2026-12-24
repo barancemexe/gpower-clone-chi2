@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpower-clone"
+version = "1.0.0"
+description = "G*Power ki-kare kontenjans tablosu güç analizinin bağımsız yeniden yazımı"
+requires-python = ">=3.11"
+dependencies = []  # CLI ve motor yalnızca standart kitaplığı kullanır
+
+[project.optional-dependencies]
+ajan = ["mcp>=1.10,<2", "anthropic>=2,<3"]
+test = ["gpower-clone[ajan]", "pytest>=8", "scipy>=1.14", "statsmodels>=0.14"]
+
+[project.scripts]
+gpower-clone = "cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["engine", "cli", "mcp_server", "agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

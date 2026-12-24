@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+
+# Temiz oda: G*Power ve decompile çıktısı repoya girmez
+*.exe
+*.dll
+*.i64
+*.gzf
+*.rep/
+*decompil*
+build/
+*.egg-info/
