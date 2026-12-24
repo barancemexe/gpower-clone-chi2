@@ -19,7 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from engine import CONTRACT_VERSION, EngineError, error_body, respond  # noqa: E402
 
-TEAM_NAME = "k4-chi2-contingency"
+TEAM_NAME = "barancemexe"  # bireysel çalışma
 
 
 def parse(argv: list[str]) -> dict[str, str]:
